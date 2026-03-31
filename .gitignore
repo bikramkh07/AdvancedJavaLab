@@ -1,0 +1,6 @@
+*.class
+*.jar
+*.zip
+apache-tomcat-*
+Tomcat10/
+.vscode/
