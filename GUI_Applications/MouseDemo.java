@@ -1,5 +1,6 @@
 import javax.swing.*;
 import java.awt.event.*;
+
 public class MouseDemo {
     public static void main(String[] args) {
         JFrame f = new JFrame("Mouse Demo");
@@ -9,7 +10,8 @@ public class MouseDemo {
             }
         });
         f.setSize(300, 300);
-        f.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE); f.setVisible(true);
-        System.out.println("Bikram Khadka");
+        f.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        f.setVisible(true);
+        System.out.println("13.Bikram Khadka");
     }
 }

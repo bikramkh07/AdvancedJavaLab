@@ -1,6 +1,7 @@
 import java.io.*;
-import javax.servlet.*;
-import javax.servlet.http.*;
+import jakarta.servlet.*;
+import jakarta.servlet.http.*;
+
 public class FormServlet extends HttpServlet {
     public void doGet(HttpServletRequest req, HttpServletResponse res)
             throws ServletException, IOException {
@@ -12,6 +13,7 @@ public class FormServlet extends HttpServlet {
         out.println("<input type='submit' value='Submit'>");
         out.println("</form></body></html>");
     }
+
     public void doPost(HttpServletRequest req, HttpServletResponse res)
             throws ServletException, IOException {
         res.setContentType("text/html");

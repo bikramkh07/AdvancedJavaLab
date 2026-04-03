@@ -1,5 +1,6 @@
 import java.beans.*;
 import java.io.*;
+
 public class Persist {
     public static void main(String[] args) throws Exception {
         // Save bean to XML
@@ -17,6 +18,6 @@ public class Persist {
         d.close();
         System.out.println("Loaded name: " + loaded.getName());
         System.out.println("Saved.");
-        System.out.println("Bikram Khadka");
+        System.out.println("29.Bikram Khadka");
     }
 }

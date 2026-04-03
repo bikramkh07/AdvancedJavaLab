@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Details Form</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f0f4f8;
+            display: flex; justify-content: center; align-items: center;
+            min-height: 100vh;
+        }
+        .form-container {
+            background: #ffffff; padding: 40px; border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            width: 100%; max-width: 450px;
+        }
+        h2 { text-align: center; color: #2d3748; margin-bottom: 30px;
+             font-size: 24px; border-bottom: 2px solid #4a90e2; padding-bottom: 12px; }
+        .form-group { margin-bottom: 20px; }
+        label { display: block; margin-bottom: 6px; color: #4a5568;
+                font-weight: 600; font-size: 14px; }
+        input[type="text"], input[type="email"], textarea {
+            width: 100%; padding: 10px 14px; border: 1px solid #cbd5e0;
+            border-radius: 8px; font-size: 15px; color: #2d3748;
+            transition: border-color 0.2s; outline: none;
+        }
+        input[type="text"]:focus, input[type="email"]:focus, textarea:focus {
+            border-color: #4a90e2; box-shadow: 0 0 0 3px rgba(74,144,226,0.15);
+        }
+        textarea { resize: vertical; min-height: 90px; }
+        button[type="submit"] {
+            width: 100%; padding: 12px; background: #4a90e2; color: white;
+            border: none; border-radius: 8px; font-size: 16px; font-weight: 600;
+            cursor: pointer; transition: background 0.2s; margin-top: 8px;
+        }
+        button[type="submit"]:hover { background: #357abd; }
+        .footer-note { text-align: center; font-size: 12px; color: #a0aec0; margin-top: 18px; }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <h2>User Details Form</h2>
+        <form action="UserServlet" method="post">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your full name" required />
+            </div>
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required />
+            </div>
+            <div class="form-group">
+                <label for="address">Address</label>
+                <textarea id="address" name="address" placeholder="Enter your address" required></textarea>
+            </div>
+            <button type="submit">Submit</button>
+        </form>
+        <p class="footer-note">BIKKHA &mdash; Advanced Java Lab</p>
+    </div>
+</body>
+</html>
